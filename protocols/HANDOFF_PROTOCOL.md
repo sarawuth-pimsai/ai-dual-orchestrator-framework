@@ -2,6 +2,8 @@
 
 Use existing project work items. Do not create duplicate tickets merely to hand off.
 
+For a task that must produce a deliverable, the deliverable field also states the type, output format and who approves it (`templates/TASK_CONTRACT.md`), and the receiver works by `protocols/SPECIALIST_EXECUTION.md`.
+
 Required fields: Handoff ID; source project/issue; sender role; receiver role; business/technical context; deliverable; acceptance criteria; exact source paths/versions/commit SHAs; dependencies; approval gate; proposed due date; next owner; confidentiality classification.
 
 States: NOT SENT -> POSTED / AWAITING RECEIVER -> ACKNOWLEDGED -> IN EXECUTION -> EVIDENCE RECEIVED -> VERIFIED. BLOCKED can apply at any stage with owner and unblock condition.

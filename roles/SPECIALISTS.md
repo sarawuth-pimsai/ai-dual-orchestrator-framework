@@ -19,3 +19,5 @@ Specialists work under their owning role and within an authorized task contract.
 | Business | Scenarios and business-fit | Write the scenarios of user behavior and the business rules that must not break; judge whether test results match what the business needs. |
 
 Business, Requirements and Implementation resolve cross-domain dependencies through the handoff protocol. A specialist recommendation or test result does not itself approve scope, spending, implementation or release.
+
+Every specialist runs a task by `protocols/SPECIALIST_EXECUTION.md`: verify capability, produce the real deliverable, check the real artifact, fix what can be fixed, deliver with evidence. Project standards come from the adopting project, not from this framework.

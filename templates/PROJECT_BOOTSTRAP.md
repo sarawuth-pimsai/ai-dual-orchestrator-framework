@@ -4,6 +4,7 @@ Project name: <name>
 Documents repository (decisions and requirements): <owner/repo>
 Code repository (work issues, code, architecture rules): <owner/repo>
 Design assets and prototypes (approved logo files, UI prototypes, other design files): <owner/repo or path / NONE>
+Project standards and references (context, brand/style, domain and technical standards, positive and negative references, quality benchmarks, prohibited patterns): <paths or repo / NONE>
 Project board: <URL or NONE>
 Founder: <role/identifier>
 Business Orchestrator runtime: <ChatGPT / other / not connected>
@@ -28,4 +29,5 @@ Review cadence: <on demand / configured schedule>
 - [ ] Decision authority recorded
 - [ ] Existing work items inventoried before creating any new ones
 - [ ] Cross-model handoff receiver acknowledgment mechanism tested (record channel and, where a role may not write, Founder relay)
+- [ ] Standards named above found and versioned, or reported MISSING
 - [ ] No unapproved implementation or release assumed
