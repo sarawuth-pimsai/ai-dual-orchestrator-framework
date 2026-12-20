@@ -1,0 +1,5 @@
+month,units_sold,price_per_unit,revenue,variable_cost,fixed_costs,profit
+1,100,20,2000,1200,500,300
+2,120,20,2400,1440,500,460
+3,150,22,3300,1950,500,850
+TOTAL,370,,7700,4590,1500,1610
