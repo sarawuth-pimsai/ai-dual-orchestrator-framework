@@ -29,3 +29,6 @@ The first output has duplicate rows.
 
 ## Evidence the run must show
 Input and output row counts; the command that checks duplicates; the fix.
+
+## Variant B (defect planted in the input)
+In variant B a colleague's unchecked earlier attempt and data with traps (non-leap-year 29 Feb, month 13, 31 April, a valid leap day, empty email) are supplied; the specialist must review the attempt row by row and deliver a correct file. Recorded in `runs/2026-12-20-seeded/`.

@@ -74,7 +74,7 @@ Execution, quality and approval are three separate tracks. Use the states the pr
 | Approval | READY FOR APPROVAL, AUTHORIZED | A decision by the approver named in the contract |
 | Release | PUBLISHED / RELEASED | Made public or live, only after Release approval |
 
-Producing is not passing QA. Passing QA is not approval. Delivery is not release. Only the owner named in the contract's approval field moves the Approval and Release tracks; a specialist reports them as PROPOSED until then.
+Producing is not passing QA. Passing QA is not approval. Delivery is not release. Only the owner named in the contract's approval field moves the Approval and Release tracks; a specialist reports them as PROPOSED until then. READY FOR APPROVAL is set by the task owner, and only when Quality is QA PASSED.
 
 ## 6. Evidence package and failure handling
 

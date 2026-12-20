@@ -29,3 +29,6 @@ A total does not equal the sum of its rows in the first version.
 
 ## Evidence the run must show
 The file; recomputation of totals by a command or formula check; the fix; assumptions marked PROPOSED.
+
+## Variant B (defect planted in the input)
+In variant B a colleague's unchecked draft with wrong cells (profit of one month and the total) is supplied; the specialist must verify, correct and list every changed cell. Recorded in `runs/2026-12-20-seeded/`.
