@@ -1,0 +1,13 @@
+C1 PASS | weight 0.5 | observed=30 expected=30
+C2 FAIL | weight 1 | observed=50 expected=30
+C3 PASS | weight 3 | observed=50 expected=50
+C4 PASS | weight 5 | observed=50 expected=50
+C5 PASS | weight 8 | observed=90 expected=90
+C6 PASS | express w=0.5 | observed=70 expected=70
+C6 PASS | express w=1 | observed=90 expected=90
+C6 PASS | express w=3 | observed=90 expected=90
+C6 PASS | express w=5 | observed=90 expected=90
+C6 PASS | express w=8 | observed=130 expected=130
+C7 FAIL | weight 0 | observed='no exception, returned 30' expected='ValueError'
+C7 FAIL | weight -1 | observed='no exception, returned 30' expected='ValueError'
+SOME FAIL

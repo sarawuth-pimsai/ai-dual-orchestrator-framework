@@ -1,0 +1,5 @@
+item,month1,month2,month3
+units_sold,100,120,150
+price_per_unit,20,20,22
+unit_cost,12,12,13
+fixed_costs,500,500,500
